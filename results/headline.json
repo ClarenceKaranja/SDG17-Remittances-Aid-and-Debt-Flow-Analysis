@@ -1,0 +1,23 @@
+{
+  "year": 2023,
+  "before": 2013,
+  "countries": 104,
+  "same": 100,
+  "sent": 596,
+  "aid": 136,
+  "fdi": 374,
+  "others": 510,
+  "share": 54,
+  "sent_before": 353,
+  "fdi_before": 636,
+  "first_sent": 52,
+  "first_aid": 27,
+  "first_fdi": 25,
+  "africa_countries": 37,
+  "africa_first_aid": 19,
+  "debt_over_aid": 70,
+  "kenya_sent": 4.2,
+  "kenya_aid": 2.6,
+  "kenya_fdi": 0.6,
+  "kenya_debt": 3.9
+}

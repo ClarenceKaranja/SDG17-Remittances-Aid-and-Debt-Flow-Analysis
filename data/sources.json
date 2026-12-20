@@ -1,0 +1,38 @@
+[
+  {
+    "code": "BX.TRF.PWKR.CD.DT",
+    "file": "data/raw/BX.TRF.PWKR.CD.DT.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/BX.TRF.PWKR.CD.DT?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "acf4625455885e0fa65673ac743325057d704baa990938d223c91fe2cd6a7596",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "DT.ODA.ODAT.CD",
+    "file": "data/raw/DT.ODA.ODAT.CD.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/DT.ODA.ODAT.CD?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "769ae415670ccce0ce7b9e6327b67425ba56fb0651812caeaf9cccec02894c08",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "BX.KLT.DINV.CD.WD",
+    "file": "data/raw/BX.KLT.DINV.CD.WD.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/BX.KLT.DINV.CD.WD?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "bb7f0fa2dc9baedaa0befa0589ddbbd4376dd39743c14cdf325dcf2c08efb4a5",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "DT.TDS.DECT.CD",
+    "file": "data/raw/DT.TDS.DECT.CD.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/DT.TDS.DECT.CD?downloadformat=csv",
+    "world_bank_last_updated": "2026-11-11",
+    "retrieved": "2026-12-19",
+    "sha256": "c50ab6414a7ea5fd12335c34a2da9a0d664b1c4345ddc89adf6f8aa69111695e",
+    "licence": "CC BY 4.0"
+  }
+]
