@@ -13,6 +13,7 @@
 .says b{color:var(--ink)}
 .says span{display:block}
 .two h3{font-size:1.1rem;margin-bottom:.6rem}
+h2+.panel{margin-top:.9rem}
 .pick{margin-bottom:1rem}
 .pick select{min-width:0;width:22rem;max-width:100%}
 .says{color:var(--ink-soft);margin:0 0 1rem;min-height:3.4rem;max-width:90ch}
